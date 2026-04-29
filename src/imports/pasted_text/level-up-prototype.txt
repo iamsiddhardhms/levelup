@@ -1,0 +1,71 @@
+Build a fully interactive, high-fidelity mobile-first prototype for the premium app "LEVEL UP" with tagline "Make Discipline Addictive". It is the “Duolingo for Discipline” — a structured adaptive personal performance system for Indian college students and young builders (JEE/NEET/GATE aspirants, coders, creators).
+
+Target users: Tier 2/3/4 college students facing distraction economy, chaotic schedules, scattered tools, fake progress, and consistency crisis. Design for low friction, lazy users, and make discipline feel fun, effortless, addictive and premium.
+
+DESIGN SYSTEM (strictly follow):
+- Apple-grade minimal luxury dark theme with deep graphite/black background (#0F0F12 or #000000)
+- Heavy glassmorphism everywhere: semi-transparent frosted glass cards (#FFFFFF with 8-15% opacity), strong backdrop blur (20-40px), thin silver borders with inner glow, floating layered depth, soft depth shadows, and mirror reflection effects
+- Accents: electric cyan (#00F5FF) and soft magenta (#FF2E9A)
+- Elegant premium typography, generous white space, zero clutter
+- Fluid micro-interactions, liquid-smooth feel, Opera GX inspired futuristic game touches
+- Blend: Apple polish + CRED elegance + Notion simplicity + Duolingo engagement + game-like motivation loops
+- Make every screen feel alive and category-defining
+
+SCREENS & FLOWS TO GENERATE:
+
+1. **Onboarding Flow** (Premium & Conversational):
+   - Multi-step interactive onboarding using elegant glass cards, sliders, and scenario-based questions
+   - Section 1: Identity Profile — questions about discipline level, motivation style (purpose/rewards/competition/pressure), focus type, procrastination triggers, stress response, energy rhythm, decision style, and learning style
+   - Section 2: Goals Mapping — career goals, exam goals (JEE/NEET/GATE), coding goals, creator goals, skill goals, and long-term ambitions. Show a personal goal map visualization
+   - Section 3: Life Operating Data — daily schedule, sleep pattern, study/work hours, distractions, energy highs and lows
+   - Section 4: Friction Audit — inconsistency level, focus issues, fake progress patterns, scattered app dependence
+   - Final Screen: Show personalized Growth Archetype (Builder, Drifter, Performer, Overthinker, or Explorer) with beautiful visualization, then unlock the main app
+
+2. **Home Dashboard**:
+   - Daily Focus Score with large motivational progress ring
+   - Streak counter with flame icon
+   - Personalized missions and Smart Daily Guidance
+   - Adaptive roadmap
+   - Guardian character evolution preview
+   - Daily energy check: “How is your energy today?” (low / medium / high) — missions adapt accordingly
+   - Tagline vibe: “Do Something. Do Anything. Keep Moving.”
+
+3. **LOCK IN Mode (Hero Feature)**:
+   - Immersive full-screen deep work engine with focus timer + Pomodoro
+   - Distraction blocker feel
+   - XP rewards, focus streaks, boss challenges, focus leagues
+   - Ambient sounds selector
+   - Game-mode productivity UI with neon futuristic touches
+
+4. **AI Discipline Coach**:
+   - Premium intelligent chat interface with glass message bubbles
+   - Private execution strategist: breaks goals into steps, recovers from inconsistency, suggests next best action, roadmap planning, accountability nudges
+
+5. **Progress System**:
+   - Levels: Explorer → Builder → Warrior → Master → Sovereign
+   - XP, badges, Guardian evolution, progress maps, visible growth
+
+6. **Advanced Insights / Reality Mirror**:
+   - Beautiful analytics showing consistency trends, drift detection, focus patterns, strengths vs weaknesses, fake progress vs real progress, weekly reflection
+
+7. **Opportunities + Growth Engine**:
+   - Personalized discovery: skill opportunities, internships, growth paths, learning recommendations, challenges based on user goals
+
+8. **Community Matching Engine**:
+   - Accountability squads, focus circles, study pods, peer groups, focus battles with personalized matching
+
+9. **Momentum Mode**:
+   - Adaptive effort engine: low-energy mode, recovery mode, high-performance mode
+
+10. **Challenge Journeys**:
+    - Transformational journeys like Discipline Forge, Focus Reset, Creator Path, Coding Sprint
+
+Additional Requirements:
+- Bottom navigation bar: Home, Lock In, Progress, Coach, Community (glassmorphic pill style)
+- Freemium feel: clearly show basic features and hint at Prime features (Smart Daily Guidance, Full AI Mentor, Advanced Insights, Opportunities, Community Matching, Adaptive Reminders)
+- Strong retention hooks: instant rewards, streaks, identity progression, Guardian evolution, social accountability
+- Ultra low friction, one-tap actions, fun and addictive experience
+- All screens fully connected with smooth prototype interactions and suggested micro-animations
+- Use iPhone 16 Pro frame, mobile-first, responsive feel, no ads, premium everywhere
+
+Generate this as a real interactive clickable prototype (not wireframes) that feels like a billion-dollar consumer app. Make it simple, human, motivating, and alive.
